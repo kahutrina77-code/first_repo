@@ -1,1 +1,2 @@
 Hello I am Trina Kahu and this is a test commit for this repository
+Hello I am Trina K and this is a text commit for this repository
